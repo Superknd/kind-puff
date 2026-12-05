@@ -1,0 +1,25 @@
+{
+  "hash": "385e6f09",
+  "configHash": "7fd4380c",
+  "lockfileHash": "bea3fad5",
+  "browserHash": "965ac620",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "28a03aeb",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "6472cd07",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-KG7T37DW": {
+      "file": "chunk-KG7T37DW.js"
+    }
+  }
+}

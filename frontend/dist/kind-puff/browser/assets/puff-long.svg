@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f2e5e3"/><stop offset="1" stop-color="#ead9c5"/></linearGradient>
+    <linearGradient id="body" x2="1"><stop stop-color="#eb8b78"/><stop offset="1" stop-color="#c95463"/></linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#27362d" flood-opacity=".2"/></filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="500" cy="102" r="112" fill="#f1cbb9" opacity=".7"/>
+  <circle cx="110" cy="395" r="118" fill="#d9d5bd" opacity=".7"/>
+  <ellipse cx="320" cy="393" rx="117" ry="20" fill="#546556" opacity=".16"/>
+  <g transform="rotate(-8 320 240)" filter="url(#shadow)">
+    <rect x="251" y="87" width="138" height="292" rx="39" fill="url(#body)"/>
+    <rect x="278" y="64" width="84" height="42" rx="15" fill="#d9ded6"/>
+    <rect x="269" y="119" width="102" height="5" rx="2.5" fill="#fff" opacity=".68"/>
+    <path d="M283 202c20-27 53-25 73-3-15 1-25 10-28 25-19-7-34 0-42 17-13-10-14-26-3-39z" fill="#ffe1ce" opacity=".86"/>
+    <text x="320" y="292" text-anchor="middle" fill="#fff7ed" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">PUFF</text>
+    <text x="320" y="321" text-anchor="middle" fill="#fff7ed" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">6000</text>
+    <rect x="305" y="348" width="30" height="6" rx="3" fill="#8f344a" opacity=".65"/>
+  </g>
+</svg>
